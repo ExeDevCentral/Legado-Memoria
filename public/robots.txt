@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://coleccion-patrimonial-chile.vercel.app/sitemap.xml

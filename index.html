@@ -1,32 +1,107 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colección Patrimonial &amp; Archivo Histórico — Chile</title>
+    <meta
+      name="description"
+      content="Catálogo, archivo y exposición del fondo histórico de libros antiguos, obras de arte de grandes maestros, manuscritos republicanos y tecnología de época para donación a museos de Chile."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#141210" />
+    <link rel="canonical" href="https://coleccion-patrimonial-chile.vercel.app/" />
 
-  <!DOCTYPE html>
-  <html lang="es">
-    <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Colección Patrimonial &amp; Archivo Histórico — Chile</title>
-      <meta name="description" content="Catálogo, archivo y exposición del fondo histórico de libros antiguos, obras de arte de grandes maestros, manuscritos republicanos y tecnología de época para donación a museos de Chile.">
-      <meta name="robots" content="index, follow">
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap">
-      <style>
-        html, body {
-          min-height: 100%;
-          margin: 0;
-          background-color: #FAF7F2;
-          color: #1C1917;
-          font-family: 'Cormorant Garamond', 'Libre Baskerville', Georgia, serif;
-          -webkit-font-smoothing: antialiased;
-          -moz-osx-font-smoothing: grayscale;
-        }
-        #root { min-height: 100%; }
-      </style>
-    </head>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_CL" />
+    <meta property="og:site_name" content="Colección Patrimonial &amp; Archivo Histórico — Chile" />
+    <meta property="og:title" content="Colección Patrimonial &amp; Archivo Histórico — Chile" />
+    <meta
+      property="og:description"
+      content="Fondo documental, bibliográfico, artístico y museográfico (Siglos XVII al XX) resguardado para su donación institucional y gratuita a museos y bibliotecas públicas de Chile."
+    />
+    <meta property="og:url" content="https://coleccion-patrimonial-chile.vercel.app/" />
+    <meta property="og:image" content="https://coleccion-patrimonial-chile.vercel.app/images/museum-hall.jpg" />
+    <meta property="og:image:alt" content="Galería de la Colección Patrimonial y Archivo Histórico de Chile" />
 
-    <body class="bg-[#FAF7F2] text-[#1C1917]">
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Colección Patrimonial &amp; Archivo Histórico — Chile" />
+    <meta
+      name="twitter:description"
+      content="Catálogo y vitrina curatorial del fondo histórico de libros raros, manuscritos de la Independencia, pintura clásica y cerámica colonial para donación a museos de Chile."
+    />
+    <meta name="twitter:image" content="https://coleccion-patrimonial-chile.vercel.app/images/museum-hall.jpg" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["ArchiveOrganization", "Museum"],
+            "@id": "https://coleccion-patrimonial-chile.vercel.app/#organization",
+            "name": "Colección Patrimonial & Archivo Histórico — Chile",
+            "alternateName": "Legado & Memoria",
+            "url": "https://coleccion-patrimonial-chile.vercel.app/",
+            "description": "Fondo privado documental, bibliográfico, artístico y tecnológico de alto valor histórico (Siglos XVII al XX) destinado a donación cultural y gratuita a museos y bibliotecas públicas de Chile.",
+            "image": "https://coleccion-patrimonial-chile.vercel.app/images/museum-hall.jpg",
+            "email": "archivo.patrimonial.chile@gmail.com",
+            "telephone": "+56 9 5409 5465",
+            "isAccessibleForFree": true,
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Santiago",
+              "addressRegion": "Región Metropolitana",
+              "addressCountry": "CL"
+            },
+            "areaServed": {
+              "@type": "Country",
+              "name": "Chile"
+            }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://coleccion-patrimonial-chile.vercel.app/#collection",
+            "url": "https://coleccion-patrimonial-chile.vercel.app/",
+            "name": "Catálogo del Patrimonio — Colección Patrimonial & Archivo Histórico de Chile",
+            "inLanguage": "es-CL",
+            "description": "Inventario curatorial de códices iluminados, primeras ediciones, pintura clásica chilena, manuscritos republicanos, cerámica colonial e instrumental científico de los siglos XVII al XX.",
+            "isPartOf": {
+              "@id": "https://coleccion-patrimonial-chile.vercel.app/#organization"
+            },
+            "about": {
+              "@type": "Thing",
+              "name": "Patrimonio Cultural e Histórico de Chile (Siglos XVII–XX)"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Special+Elite&display=swap"
+    />
+    <style>
+      html, body {
+        min-height: 100%;
+        margin: 0;
+        background-color: #FAF7F2;
+        color: #1C1917;
+        font-family: 'Cormorant Garamond', 'Libre Baskerville', Georgia, serif;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      #root { min-height: 100%; }
+    </style>
+  </head>
+
+  <body class="bg-[#FAF7F2] text-[#1C1917]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

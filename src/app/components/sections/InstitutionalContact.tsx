@@ -144,10 +144,11 @@ export function InstitutionalContact() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
+                    <label htmlFor="contact-name" className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
                       Nombre Completo *
                     </label>
                     <input
+                      id="contact-name"
                       type="text"
                       required
                       value={formData.name}
@@ -158,10 +159,11 @@ export function InstitutionalContact() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
+                    <label htmlFor="contact-institution" className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
                       Institución o Museo *
                     </label>
                     <input
+                      id="contact-institution"
                       type="text"
                       required
                       value={formData.institution}
@@ -174,10 +176,11 @@ export function InstitutionalContact() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
+                    <label htmlFor="contact-email" className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
                       Correo Electrónico *
                     </label>
                     <input
+                      id="contact-email"
                       type="email"
                       required
                       value={formData.email}
@@ -188,10 +191,11 @@ export function InstitutionalContact() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
+                    <label htmlFor="contact-phone" className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
                       Teléfono de Contacto *
                     </label>
                     <input
+                      id="contact-phone"
                       type="tel"
                       required
                       value={formData.phone}
@@ -203,10 +207,11 @@ export function InstitutionalContact() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
+                  <label htmlFor="contact-interest" className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
                     Área o Piezas de Mayor Interés
                   </label>
                   <select
+                    id="contact-interest"
                     value={formData.interest}
                     onChange={(e) => setFormData({ ...formData, interest: e.target.value })}
                     className="w-full px-3.5 py-2.5 bg-[#FAF7F2] border border-[#9E7B3B]/30 rounded text-sm font-serif text-[#1C1917] focus:outline-hidden focus:ring-2 focus:ring-[#9E7B3B]"
@@ -220,10 +225,11 @@ export function InstitutionalContact() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
+                  <label htmlFor="contact-message" className="block text-xs font-cinzel font-semibold text-[#1C1917] mb-1.5">
                     Mensaje / Motivo de la Solicitud *
                   </label>
                   <textarea
+                    id="contact-message"
                     required
                     rows={4}
                     value={formData.message}

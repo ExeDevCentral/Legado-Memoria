@@ -103,6 +103,51 @@
   p {
     font-family: 'Cormorant Garamond', 'Libre Baskerville', Georgia, serif;
   }
+
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid #9E7B3B;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+/* Enlace de salto al contenido principal (WCAG 2.2 AA) */
+.skip-to-content {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  background-color: #141210;
+  color: #FAF7F2;
+  border: 2px solid #D4AF37;
+  border-radius: 0.375rem;
+  font-family: 'Cinzel', serif;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  transition: top 0.15s ease;
+}
+
+.skip-to-content:focus {
+  top: 1rem;
+}
+
+/* Respeto estricto a preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 /* Clases de impresión de ficha museográfica */
