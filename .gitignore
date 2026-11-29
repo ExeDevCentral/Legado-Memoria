@@ -28,3 +28,4 @@ dist-ssr
 # Local environment and build artifacts
 .env
 coverage/
+.env*
