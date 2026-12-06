@@ -1,5 +1,6 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { BookOpen, Shield, Award, Landmark, ArrowRight, Sparkles } from 'lucide-react';
+import { DecodeText, Magnetic, SpotlightCard } from '@/components/fx';
 
 export function ArchiveHero() {
   const prefersReducedMotion = useReducedMotion();
@@ -99,9 +100,10 @@ export function ArchiveHero() {
             className="inline-flex items-center gap-2 px-5 py-2 bg-[#1C1814]/90 border-2 border-[#D4AF37]/60 rounded-full shadow-[0_0_20px_rgba(212,175,55,0.2)] mb-8 backdrop-blur-md"
           >
             <Sparkles className="w-4 h-4 text-[#D4AF37]" aria-hidden="true" />
-            <span className="font-cinzel text-xs md:text-sm font-bold tracking-widest text-[#D4AF37] uppercase">
-              Archivo Histórico &amp; Patrimonio Cultural de Chile
-            </span>
+            <DecodeText
+              text="Archivo Histórico & Patrimonio Cultural de Chile"
+              className="font-cinzel text-xs md:text-sm font-bold tracking-widest text-[#D4AF37] uppercase"
+            />
           </motion.div>
 
           {/* Main Dignified Title with Golden Typography */}
@@ -134,15 +136,17 @@ export function ArchiveHero() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16"
           >
-            <button
-              type="button"
-              onClick={() => scrollToSection('vitrina')}
-              className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-[#D4AF37] to-[#B8860B] text-[#12100E] hover:from-[#E5C158] hover:to-[#C59B27] rounded-md font-cinzel font-bold text-base tracking-wide transition-all shadow-[0_0_25px_rgba(212,175,55,0.4)] hover:shadow-[0_0_35px_rgba(212,175,55,0.6)] flex items-center justify-center gap-3 cursor-pointer"
-            >
-              <Sparkles className="w-5 h-5 text-[#12100E]" aria-hidden="true" />
-              <span>Explorar Vitrina 3D Interactiva</span>
-              <ArrowRight className="w-4 h-4" aria-hidden="true" />
-            </button>
+            <Magnetic className="w-full sm:w-auto">
+              <button
+                type="button"
+                onClick={() => scrollToSection('vitrina')}
+                className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-[#D4AF37] to-[#B8860B] text-[#12100E] hover:from-[#E5C158] hover:to-[#C59B27] rounded-md font-cinzel font-bold text-base tracking-wide transition-all shadow-[0_0_25px_rgba(212,175,55,0.4)] hover:shadow-[0_0_35px_rgba(212,175,55,0.6)] flex items-center justify-center gap-3 cursor-pointer"
+              >
+                <Sparkles className="w-5 h-5 text-[#12100E]" aria-hidden="true" />
+                <span>Explorar Vitrina 3D Interactiva</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </button>
+            </Magnetic>
 
             <button
               type="button"
@@ -156,10 +160,7 @@ export function ArchiveHero() {
 
           {/* 3 Pillars of Prestige with Golden Frames */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-10 border-t border-[#D4AF37]/30 text-left">
-            <motion.div
-              whileHover={prefersReducedMotion ? undefined : { y: -4 }}
-              className="bg-[#1C1814]/90 p-6 rounded-xl border border-[#D4AF37]/40 shadow-xl backdrop-blur-xs"
-            >
+            <SpotlightCard className="bg-[#1C1814]/90 p-6 rounded-xl border border-[#D4AF37]/40 shadow-xl backdrop-blur-xs">
               <div className="w-10 h-10 rounded-lg bg-[#2A241E] border border-[#D4AF37]/60 flex items-center justify-center text-[#D4AF37] mb-4">
                 <Award className="w-5 h-5" aria-hidden="true" />
               </div>
@@ -169,12 +170,9 @@ export function ArchiveHero() {
               <p className="text-xs font-serif text-[#D8C7A5] leading-relaxed">
                 Incunables, códices en vitela con pan de oro, jarrones barrocos coloniales y lienzos de los grandes maestros chilenos.
               </p>
-            </motion.div>
+            </SpotlightCard>
 
-            <motion.div
-              whileHover={prefersReducedMotion ? undefined : { y: -4 }}
-              className="bg-[#1C1814]/90 p-6 rounded-xl border border-[#D4AF37]/40 shadow-xl backdrop-blur-xs"
-            >
+            <SpotlightCard className="bg-[#1C1814]/90 p-6 rounded-xl border border-[#D4AF37]/40 shadow-xl backdrop-blur-xs">
               <div className="w-10 h-10 rounded-lg bg-[#2A241E] border border-[#D4AF37]/60 flex items-center justify-center text-[#D4AF37] mb-4">
                 <Shield className="w-5 h-5" aria-hidden="true" />
               </div>
@@ -184,12 +182,9 @@ export function ArchiveHero() {
               <p className="text-xs font-serif text-[#D8C7A5] leading-relaxed">
                 Desacidificación de papel de trapo, estabilización de pigmentos minerales y pasivación de metales nobles.
               </p>
-            </motion.div>
+            </SpotlightCard>
 
-            <motion.div
-              whileHover={prefersReducedMotion ? undefined : { y: -4 }}
-              className="bg-[#1C1814]/90 p-6 rounded-xl border border-[#D4AF37]/40 shadow-xl backdrop-blur-xs"
-            >
+            <SpotlightCard className="bg-[#1C1814]/90 p-6 rounded-xl border border-[#D4AF37]/40 shadow-xl backdrop-blur-xs">
               <div className="w-10 h-10 rounded-lg bg-[#2A241E] border border-[#D4AF37]/60 flex items-center justify-center text-[#D4AF37] mb-4">
                 <Landmark className="w-5 h-5" aria-hidden="true" />
               </div>
@@ -199,7 +194,7 @@ export function ArchiveHero() {
               <p className="text-xs font-serif text-[#D8C7A5] leading-relaxed">
                 Fondo sin fin de lucro, reservado para enriquecer el acervo de museos y bibliotecas públicas de Chile.
               </p>
-            </motion.div>
+            </SpotlightCard>
           </div>
         </div>
       </div>

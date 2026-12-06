@@ -12,6 +12,7 @@ import {
   FileText,
 } from 'lucide-react';
 import { ARCHIVE_ITEMS } from '../../data/archiveData';
+import { BorderBeam } from '@/components/fx';
 
 type LightingMode = 'warm' | 'zenith' | 'grazing';
 
@@ -117,7 +118,8 @@ export function InteractiveVitrine({ onInspectItem }: InteractiveVitrineProps) {
           {/* Main Display Vitrine (Left 7 cols) */}
           <div className="lg:col-span-7 flex flex-col items-center">
             {/* Vitrine Glass Case Frame */}
-            <div className="relative w-full max-w-2xl aspect-[4/3] rounded-2xl p-1 bg-gradient-to-b from-[#D4AF37]/60 via-[#856428]/30 to-[#D4AF37]/70 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9),0_0_30px_rgba(212,175,55,0.15)]">
+            <div className="relative w-full max-w-2xl aspect-[4/3] rounded-2xl p-1 bg-gradient-to-b from-[#D4AF37]/60 via-[#856428]/30 to-[#D4AF37]/70 shadow-[0_20px_60px_-15px_rgba(0,0,0,0.9),0_0_30px_rgba(212,175,55,0.15)] fx-hairline fx-inner-highlight">
+              <BorderBeam color="#D4AF37" />
               <div
                 ref={vitrineRef}
                 onMouseMove={handleMouseMove}

@@ -11,6 +11,7 @@ import { InstitutionalContact } from './components/sections/InstitutionalContact
 import { ArchiveFooter } from './components/sections/ArchiveFooter';
 import { AccessibilityToolbar } from './components/ui/AccessibilityToolbar';
 import { MuseumAmbient } from './components/effects/MuseumAmbient';
+import { NoiseOverlay } from '@/components/fx';
 import type { TimelineEra } from './data/archiveData';
 
 export default function App() {
@@ -47,6 +48,7 @@ export default function App() {
 
         {/* Motas doradas de museo */}
         <MuseumAmbient />
+        <NoiseOverlay />
 
         {/* Barra de accesibilidad para lectura senior */}
         <AccessibilityToolbar />
